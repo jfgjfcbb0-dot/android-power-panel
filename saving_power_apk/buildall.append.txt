@@ -1,0 +1,6 @@
+# 在 buildall.sh 中 one() 函数定义之后、构建序列末尾，追加以下一行，
+# 用于构建 proj_power（输出 APK 名 localai_power，包名 com.panelapp.power）：
+
+one $B/proj_power localai_power
+
+# 说明：one() 第二参是【输出 APK 名】，不是包名。

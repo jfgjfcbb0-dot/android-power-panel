@@ -1,0 +1,5 @@
+# 在 buildall.sh 中 one() 定义之后追加一行，构建 proj_panel（输出 APK 名 localai_panel，包名 com.panelapp.panel）：
+
+one $B/proj_panel localai_panel
+
+# 说明：第二参为输出 APK 名，与 open/close/power 的命名规则一致。

@@ -1,0 +1,12 @@
+# 节省功耗 - 用户跳过列表示例
+# 用法：复制本文件为 power_save_skip.txt，再按需编辑。
+# 每行写一个"不想被挂起"的应用包名；# 开头为注释。
+# 脚本会跳过这些包名（保护名单本身已内置，无需重复写）。
+
+# 示例（替换成你实际要保留后台的应用）：
+# com.tencent.mm            # 微信
+# com.tencent.mobileqq      # QQ
+# com.autonavi.minimap      # 高德地图
+# com.netease.cloudmusic    # 网易云音乐
+
+# 注意：抖音主包 / 游戏 / 微信输入法 / 浏览器 已在保护名单中，无需在此重复。
